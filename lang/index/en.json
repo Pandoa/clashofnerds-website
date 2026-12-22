@@ -1,5 +1,21 @@
 [
   {
+    "datePublished": "2025-01-01",
+    "ogLocale": "en_US",
+    "howEyebrow": "How It Works",
+    "howTitleLine1": "Duel Anyone,",
+    "howTitleLine2": "Anywhere",
+    "howDescription": "Clash of Nerds is a head-to-head trivia game. Pick a topic, get matched with an opponent, and answer faster and more accurately to win the round.",
+    "howStep1Title": "Pick a Topic",
+    "howStep1Body": "Choose from countries, capitals, flags, astronomy, chemistry, or general knowledge. Each duel draws questions from the category you select.",
+    "howStep2Title": "Get Matched",
+    "howStep2Body": "You are paired with a real opponent at your skill level. Both players see the same question at the same time.",
+    "howStep3Title": "Answer Faster",
+    "howStep3Body": "Correct answers score points, and speed breaks ties. Win the duel and climb the leaderboard.",
+    "faqEyebrow": "FAQ",
+    "faqTitleLine1": "Questions,",
+    "faqTitleLine2": "Answered",
+    
     "out_filename": "index.html",
     "lang": "en",
     "app_store_lang": "en",
